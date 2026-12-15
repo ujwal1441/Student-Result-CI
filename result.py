@@ -5,7 +5,7 @@ def calculate_result(marks):
         raise ValueError("Marks must be between 0 and 100")
     total = sum(marks)
     average = total / len(marks)
-    if any(mark < 40 for mark in marks):
+    if any(mark < 0 for mark in marks):
         status = "Fail"
     else:
         status = "Pass"
@@ -14,3 +14,4 @@ def calculate_result(marks):
         "average": average,
         "status": status
     }
+jbihbuy get error
